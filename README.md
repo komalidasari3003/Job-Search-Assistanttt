@@ -3,7 +3,7 @@
 **The self-hosted AI-powered job search assistant with intelligent resume reviews, job matching, automated job discovery, and AI agent integration.**
 
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_URL">Live Demo</a> ·
+  
   <a href="#quick-start">Quick Start</a> ·
   <a href="#ai-assistant-in-app-chat">AI Assistant</a> ·
   <a href="#mcp-server-ai-agent-integration">MCP Setup</a> ·
